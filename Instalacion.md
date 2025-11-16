@@ -1,12 +1,12 @@
 Requisitos Previos
 Node.js (v16 o superior)
 
-Un servidor de Base de Datos (ej. MySQL)
+Un servidor de Base de Datos (potgres)
 
 Git
 
 Guía Paso a Paso
-Clonar el repositorio: git clone https://github.com/tu-usuario/abmodel.git
+Clonar el repositorio:(https://github.com/GAF3R0/CalidadDesarrollo.git)
 
 Instalar dependencias del Backend:
 
@@ -32,3 +32,5 @@ Correr el Frontend: npm run dev
 
 Ejecución Inicial
 Una vez que ambos servidores (frontend y backend) estén corriendo, puedes acceder a la aplicación en http://localhost:3000 (o el puerto que esté configurado)
+
+esto de manera local ya que nuestro programa aun no se encuentra en la nube 
